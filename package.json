@@ -1,0 +1,1 @@
+{"name":"atlas-orchestrator","type":"module","scripts":{"start":"node index.mjs"},"dependencies":{"@anthropic-ai/sdk":"latest","@supabase/supabase-js":"latest"}}
